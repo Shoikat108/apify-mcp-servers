@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "website-lead-auditor": {
+      "url": "https://shoikat108--website-lead-tech-auditor-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "domain-security": {
+      "url": "https://shoikat108--email-deliverability-dns-security-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "feed-intelligence": {
+      "url": "https://shoikat108--rss-sitemap-feed-intelligence-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "privacy-sanitizer": {
+      "url": "https://shoikat108--ai-privacy-pii-data-sanitizer-mcp.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    },
+    "google-blogger": {
+      "url": "https://shoikat108--google-blogger-mcp-server.apify.actor/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN",
+        "x-google-access-token": "YOUR_GOOGLE_OAUTH_ACCESS_TOKEN",
+        "x-blogger-blog-id": "YOUR_NUMERIC_BLOG_ID"
+      }
+    }
+  }
+}

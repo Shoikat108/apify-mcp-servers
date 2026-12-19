@@ -1,0 +1,44 @@
+{
+  "mcpServers": {
+    "website-lead-auditor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://shoikat108--website-lead-tech-auditor-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+      ]
+    },
+    "domain-security": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://shoikat108--email-deliverability-dns-security-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+      ]
+    },
+    "feed-intelligence": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://shoikat108--rss-sitemap-feed-intelligence-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+      ]
+    },
+    "privacy-sanitizer": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://shoikat108--ai-privacy-pii-data-sanitizer-mcp.apify.actor/mcp",
+        "--header",
+        "Authorization: Bearer YOUR_APIFY_API_TOKEN"
+      ]
+    }
+  }
+}
